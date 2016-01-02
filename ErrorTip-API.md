@@ -21,5 +21,6 @@ errorMsg -錯誤訊息
 設定提示，無回傳值，
 
 ca - 滑鼠動作所執行區域
-errors - 利用JavaCompiler、DiagnosticsCollector所取得的錯誤訊息，亦為compile2GetErrorMsg(String fileName_)所取得的值
+errors - 利用JavaCompiler、DiagnosticsCollector所取得的錯誤訊息，
+         亦為compile2GetErrorMsg(String fileName_)所取得的值
 ```
